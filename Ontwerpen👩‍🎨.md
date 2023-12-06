@@ -18,14 +18,14 @@ Kleurcodering van de living styleguide toepassen om interactieve elementen te on
 ### User Flow:
 Ik heb pijlen gebruikt om de stappen van de gebruikersinteractie aan te geven, van de knop naar het invoerveld en vervolgens naar het aanmaken van de lijst.
 <img width="923" alt="Schermafbeelding 2023-12-06 om 11 54 40" src="https://github.com/Naddybs/fix-the-flow-wireflow/assets/144009698/0dc8ad3a-9483-491a-8afb-987eccbfdd6c">
-<img width="318" alt="Schermafbeelding 2023-12-06 om 12 18 07" src="https://github.com/Naddybs/fix-the-flow-wireflow/assets/144009698/ddab8a62-dcc9-4b11-b89e-2b5544b8a70a">
+<img width="900" alt="Schermafbeelding 2023-12-06 om 12 18 07" src="https://github.com/Naddybs/fix-the-flow-wireflow/assets/144009698/ddab8a62-dcc9-4b11-b89e-2b5544b8a70a">
 
 ### Staten en Titels:
 Elke staat heb ik een nummer en een titel gegeven om een duidelijk overzicht te bieden van de voortgang binnen de wireflow.
 
 ### Breakdown Schetsen:
 Ik heb een breakdown schets gemaakt om de implementatie in code te vergemakkelijken.
-<img width="323" alt="Schermafbeelding 2023-12-06 om 12 18 30" src="https://github.com/Naddybs/fix-the-flow-wireflow/assets/144009698/bd7c3485-76bd-4545-8585-55ed7709da00">
+<img width="900" alt="Schermafbeelding 2023-12-06 om 12 18 30" src="https://github.com/Naddybs/fix-the-flow-wireflow/assets/144009698/bd7c3485-76bd-4545-8585-55ed7709da00">
 
 ### Gedachte- en Procesverkenning:
 Tijdens het ontwerpen heb ik de focus gelegd op de gebruikerservaring, met aandacht voor een vloeiende overgang tussen verschillende interactieve elementen. Dit ontwerpproces bood een gestructureerde aanpak om de functionaliteit te implementeren met aandacht voor gebruikersinteractie.
