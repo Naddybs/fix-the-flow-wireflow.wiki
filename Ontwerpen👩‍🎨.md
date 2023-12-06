@@ -29,3 +29,6 @@ Ik heb een breakdown schets gemaakt om de implementatie in code te vergemakkelij
 
 ### Gedachte- en Procesverkenning:
 Tijdens het ontwerpen heb ik de focus gelegd op de gebruikerservaring, met aandacht voor een vloeiende overgang tussen verschillende interactieve elementen. Dit ontwerpproces bood een gestructureerde aanpak om de functionaliteit te implementeren met aandacht voor gebruikersinteractie.
+
+### Feedback
+<img width="1017" alt="Schermafbeelding 2023-12-06 om 12 33 26" src="https://github.com/Naddybs/fix-the-flow-wireflow/assets/144009698/8251ca97-64aa-4f14-b32b-5fc76138a04b">
