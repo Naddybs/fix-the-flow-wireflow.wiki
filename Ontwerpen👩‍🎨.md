@@ -19,7 +19,6 @@ Kleurcodering van de living styleguide toepassen om interactieve elementen te on
 Ik heb pijlen gebruikt om de stappen van de gebruikersinteractie aan te geven, van de knop naar het invoerveld en vervolgens naar het aanmaken van de lijst.
 <img width="947" alt="Schermafbeelding 2023-12-08 om 02 35 30" src="https://github.com/Naddybs/fix-the-flow-wireflow/assets/144009698/4f93f788-d03d-4614-8510-d80316c7ff50">
 
-<img width="900" alt="Schermafbeelding 2023-12-06 om 12 18 07" src="https://github.com/Naddybs/fix-the-flow-wireflow/assets/144009698/ddab8a62-dcc9-4b11-b89e-2b5544b8a70a">
 
 ### Staten en Titels:
 Elke staat heb ik een nummer en een titel gegeven om een duidelijk overzicht te bieden van de voortgang binnen de wireflow.
